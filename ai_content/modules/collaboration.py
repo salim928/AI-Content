@@ -1,6 +1,6 @@
 """Collaboration workspace module."""
 from datetime import datetime, timedelta
-from typing import Dict, List, Optional
+from typing import Any, Dict, List, Optional
 from loguru import logger
 
 
@@ -19,7 +19,7 @@ class CollaborationWorkspace:
         description: str,
         owner: str,
         team_members: List[str]
-    ) -> Dict[str, any]:
+    ) -> Dict[str, Any]:
         """Create a new collaboration project.
         
         Args:
@@ -54,7 +54,7 @@ class CollaborationWorkspace:
         task_name: str,
         assignee: str,
         deadline: Optional[datetime] = None
-    ) -> Dict[str, any]:
+    ) -> Dict[str, Any]:
         """Assign a task to a team member.
         
         Args:
@@ -88,7 +88,7 @@ class CollaborationWorkspace:
         asset_path: str,
         shared_by: str,
         notes: Optional[str] = None
-    ) -> Dict[str, any]:
+    ) -> Dict[str, Any]:
         """Share an asset with the team.
         
         Args:
@@ -122,7 +122,7 @@ class CollaborationWorkspace:
         asset_id: str,
         user: str,
         comment: str
-    ) -> Dict[str, any]:
+    ) -> Dict[str, Any]:
         """Add a comment to an asset.
         
         Args:
@@ -149,7 +149,7 @@ class CollaborationWorkspace:
     def get_project_status(
         self,
         project_id: str
-    ) -> Dict[str, any]:
+    ) -> Dict[str, Any]:
         """Get status overview of a project.
         
         Args:
@@ -180,7 +180,7 @@ class CollaborationWorkspace:
         project_id: str,
         email: str,
         role: str = "contributor"
-    ) -> Dict[str, any]:
+    ) -> Dict[str, Any]:
         """Invite a new team member to a project.
         
         Args:
@@ -210,7 +210,7 @@ class CollaborationWorkspace:
         self,
         project_id: str,
         limit: int = 20
-    ) -> List[Dict[str, any]]:
+    ) -> List[Dict[str, Any]]:
         """Get recent activity feed for a project.
         
         Args:

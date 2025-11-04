@@ -1,6 +1,6 @@
 """Analytics module for tracking engagement and performance."""
 from datetime import datetime, timedelta
-from typing import Dict, List, Optional
+from typing import Any, Dict, List, Optional
 from loguru import logger
 
 
@@ -15,7 +15,7 @@ class AnalyticsTracker:
         self,
         video_id: str,
         platform: str
-    ) -> Dict[str, any]:
+    ) -> Dict[str, Any]:
         """Get statistics for a specific video.
         
         Args:
@@ -48,7 +48,7 @@ class AnalyticsTracker:
         self,
         platform: str,
         timeframe: str = "30d"
-    ) -> Dict[str, any]:
+    ) -> Dict[str, Any]:
         """Get overall channel analytics.
         
         Args:
@@ -88,7 +88,7 @@ class AnalyticsTracker:
         self,
         video_ids: List[str],
         platform: str
-    ) -> Dict[str, any]:
+    ) -> Dict[str, Any]:
         """Analyze engagement patterns across videos.
         
         Args:
@@ -122,7 +122,7 @@ class AnalyticsTracker:
         self,
         start_date: datetime,
         end_date: datetime
-    ) -> Dict[str, any]:
+    ) -> Dict[str, Any]:
         """Track revenue and monetization metrics.
         
         Args:
@@ -155,7 +155,7 @@ class AnalyticsTracker:
         self,
         video_ids: List[str],
         metric: str = "views"
-    ) -> List[Dict[str, any]]:
+    ) -> List[Dict[str, Any]]:
         """Compare performance of multiple videos.
         
         Args:

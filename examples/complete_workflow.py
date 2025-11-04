@@ -1,10 +1,3 @@
-# Example: Complete Video Creation Workflow
-
-This example demonstrates the complete workflow of creating a video from start to finish.
-
-## Script
-
-```python
 #!/usr/bin/env python3
 """Complete video creation workflow example."""
 
@@ -14,6 +7,7 @@ from ai_content.modules.voiceover import VoiceoverGenerator
 from ai_content.modules.thumbnail import ThumbnailGenerator
 from ai_content.modules.uploader import SocialMediaUploader
 from ai_content.core.config import config
+
 
 def create_complete_video(topic: str):
     """Create a complete video from topic to upload."""
@@ -105,12 +99,4 @@ if __name__ == "__main__":
     result = create_complete_video("Top 5 Passive Income Ideas for 2024")
     
     print("\n🎉 Success! Your video is live on multiple platforms.")
-```
 
-## Usage
-
-Run the example:
-
-```bash
-python examples/complete_workflow.py
-```

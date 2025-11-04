@@ -1,6 +1,6 @@
 """Social media upload module."""
 from pathlib import Path
-from typing import Dict, List, Optional
+from typing import Dict, List, Optional, Any
 from datetime import datetime
 from loguru import logger
 
@@ -21,7 +21,7 @@ class SocialMediaUploader:
         thumbnail_path: Optional[Path] = None,
         category: str = "22",  # People & Blogs
         privacy: str = "public"
-    ) -> Dict[str, any]:
+    ) -> Dict[str, Any]:
         """Upload video to YouTube.
         
         Args:
@@ -59,7 +59,7 @@ class SocialMediaUploader:
         caption: str,
         hashtags: List[str],
         privacy: str = "public"
-    ) -> Dict[str, any]:
+    ) -> Dict[str, Any]:
         """Upload video to TikTok.
         
         Args:
@@ -93,7 +93,7 @@ class SocialMediaUploader:
         video_path: Path,
         caption: str,
         hashtags: List[str]
-    ) -> Dict[str, any]:
+    ) -> Dict[str, Any]:
         """Upload video to Instagram.
         
         Args:
@@ -123,7 +123,7 @@ class SocialMediaUploader:
         platform: str,
         scheduled_time: datetime,
         **kwargs
-    ) -> Dict[str, any]:
+    ) -> Dict[str, Any]:
         """Schedule a video upload.
         
         Args:
@@ -150,9 +150,9 @@ class SocialMediaUploader:
     
     def bulk_upload(
         self,
-        videos: List[Dict[str, any]],
+        videos: List[Dict[str, Any]],
         platforms: List[str]
-    ) -> List[Dict[str, any]]:
+    ) -> List[Dict[str, Any]]:
         """Upload multiple videos to multiple platforms.
         
         Args:

@@ -1,6 +1,6 @@
 """Core content generation module."""
 import json
-from typing import Dict, List, Optional
+from typing import Any, Dict, List, Optional
 from loguru import logger
 
 
@@ -56,7 +56,7 @@ class ContentGenerator:
         topic: str,
         duration: int = 600,
         style: str = "educational"
-    ) -> Dict[str, any]:
+    ) -> Dict[str, Any]:
         """Generate a video script.
         
         Args:
@@ -116,7 +116,7 @@ class ContentGenerator:
         title: str,
         description: str,
         keywords: List[str]
-    ) -> Dict[str, any]:
+    ) -> Dict[str, Any]:
         """Optimize content for SEO.
         
         Args:
@@ -144,7 +144,7 @@ class ContentGenerator:
         logger.success("SEO optimization complete")
         return seo_data
     
-    def suggest_improvements(self, script: Dict[str, any]) -> List[str]:
+    def suggest_improvements(self, script: Dict[str, Any]) -> List[str]:
         """Suggest improvements for a script.
         
         Args:

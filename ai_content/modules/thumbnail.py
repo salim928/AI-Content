@@ -1,6 +1,6 @@
 """Thumbnail generation module."""
 from pathlib import Path
-from typing import Dict, List, Optional, Tuple
+from typing import Any, Dict, List, Optional, Tuple
 from loguru import logger
 
 
@@ -70,7 +70,7 @@ class ThumbnailGenerator:
         self,
         thumbnail_path: Path,
         title: str
-    ) -> Dict[str, any]:
+    ) -> Dict[str, Any]:
         """Optimize thumbnail for click-through rate.
         
         Args:

@@ -1,6 +1,6 @@
 """Scheduler module for managing multi-channel content scheduling."""
 from datetime import datetime, timedelta
-from typing import Dict, List, Optional
+from typing import Any, Dict, List, Optional
 from loguru import logger
 
 
@@ -17,8 +17,8 @@ class ContentScheduler:
         video_path: str,
         platforms: List[str],
         post_time: datetime,
-        metadata: Dict[str, any]
-    ) -> Dict[str, any]:
+        metadata: Dict[str, Any]
+    ) -> Dict[str, Any]:
         """Create a scheduled post.
         
         Args:
@@ -50,7 +50,7 @@ class ContentScheduler:
         self,
         start_date: datetime,
         end_date: datetime
-    ) -> List[Dict[str, any]]:
+    ) -> List[Dict[str, Any]]:
         """Get content calendar for a date range.
         
         Args:
@@ -84,7 +84,7 @@ class ContentScheduler:
         self,
         platform: str,
         audience_timezone: str = "UTC"
-    ) -> Dict[str, any]:
+    ) -> Dict[str, Any]:
         """Suggest optimal posting times based on analytics.
         
         Args:
@@ -120,10 +120,10 @@ class ContentScheduler:
     
     def bulk_schedule(
         self,
-        videos: List[Dict[str, any]],
+        videos: List[Dict[str, Any]],
         start_date: datetime,
         frequency: str = "daily"
-    ) -> List[Dict[str, any]]:
+    ) -> List[Dict[str, Any]]:
         """Schedule multiple videos at once.
         
         Args:
@@ -176,7 +176,7 @@ class ContentScheduler:
         self,
         schedule_id: str,
         new_time: datetime
-    ) -> Dict[str, any]:
+    ) -> Dict[str, Any]:
         """Reschedule a post.
         
         Args:

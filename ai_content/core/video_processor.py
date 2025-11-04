@@ -1,6 +1,6 @@
 """Video processing module for creating final videos."""
 from pathlib import Path
-from typing import Dict, List, Optional
+from typing import Any, Dict, List, Optional
 from loguru import logger
 
 
@@ -19,7 +19,7 @@ class VideoProcessor:
     
     def create_video(
         self,
-        script: Dict[str, any],
+        script: Dict[str, Any],
         voiceover_path: Optional[Path] = None,
         background_music: Optional[Path] = None,
         visual_style: str = "minimal"
@@ -52,7 +52,7 @@ class VideoProcessor:
     def add_subtitles(
         self,
         video_path: Path,
-        script: Dict[str, any],
+        script: Dict[str, Any],
         style: str = "modern"
     ) -> Path:
         """Add subtitles to a video.
@@ -98,7 +98,7 @@ class VideoProcessor:
         self,
         video_path: Path,
         platform: str = "youtube"
-    ) -> Dict[str, any]:
+    ) -> Dict[str, Any]:
         """Optimize video for specific platform.
         
         Args:
